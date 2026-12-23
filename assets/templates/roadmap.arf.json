@@ -1,0 +1,28 @@
+{
+  "format": "ARF",
+  "version": 1,
+  "roadmap": {
+    "title": "Learning goal",
+    "description": "Describe the learner and the final deliverable.",
+    "nodes": [
+      {
+        "id": "foundation",
+        "title": "Learn the foundation",
+        "kind": "topic",
+        "description": "Describe how the learner demonstrates this concept."
+      },
+      {
+        "id": "apply_skill",
+        "title": "Apply the skill in a small project",
+        "kind": "project",
+        "description": "Describe the deliverable and checks."
+      }
+    ],
+    "edges": [
+      {
+        "source": "foundation",
+        "target": "apply_skill"
+      }
+    ]
+  }
+}

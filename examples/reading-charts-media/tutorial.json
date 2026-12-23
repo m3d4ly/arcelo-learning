@@ -1,0 +1,203 @@
+{
+  "format": "ATF",
+  "version": 1,
+  "tutorial": {
+    "title": "Read and check a bar chart",
+    "description": "Practice reading counts and auditing a chart with one small dataset.",
+    "language": "en",
+    "difficulty": "beginner",
+    "objectives": [
+      "Read exact counts from a chart scale.",
+      "Calculate a difference and explain what a zero baseline preserves."
+    ],
+    "prerequisites": [
+      "Subtract whole numbers."
+    ],
+    "chapters": [
+      {
+        "id": "chart_basics",
+        "title": "Read, compare and verify",
+        "lessons": [
+          {
+            "id": "read_bar",
+            "title": "Read and compare the counts",
+            "blocks": [
+              {
+                "id": "read_heading",
+                "type": "heading",
+                "payload": {
+                  "level": 2,
+                  "text": "Start with the scale"
+                },
+                "position": 1
+              },
+              {
+                "id": "read_intro",
+                "type": "paragraph",
+                "payload": {
+                  "text": "A bar encodes a value through its length. Read the unit and tick spacing before comparing two bars."
+                },
+                "position": 2
+              },
+              {
+                "id": "read_steps",
+                "type": "list",
+                "payload": {
+                  "ordered": true,
+                  "items": [
+                    "Identify the categories on the horizontal axis.",
+                    "Read the unit and tick labels on the vertical axis.",
+                    "Read each value and state the difference in the same unit."
+                  ]
+                },
+                "position": 3
+              },
+              {
+                "id": "book_table",
+                "type": "table",
+                "payload": {
+                  "headers": [
+                    "Day",
+                    "Books"
+                  ],
+                  "rows": [
+                    [
+                      "Monday",
+                      "5"
+                    ],
+                    [
+                      "Tuesday",
+                      "8"
+                    ],
+                    [
+                      "Wednesday",
+                      "6"
+                    ]
+                  ]
+                },
+                "position": 4
+              },
+              {
+                "id": "book_figure",
+                "type": "image",
+                "payload": {
+                  "assetId": "books",
+                  "alt": "Bar chart of books read. Monday 5, Tuesday 8, Wednesday 6. Vertical axis starts at zero.",
+                  "caption": "Tuesday has the highest count at 8 books. The table gives the same values."
+                },
+                "position": 5
+              },
+              {
+                "id": "read_counts",
+                "type": "code",
+                "payload": {
+                  "language": "python",
+                  "source": "counts = {'Monday': 5, 'Tuesday': 8, 'Wednesday': 6}\nprint(counts['Tuesday'] - counts['Monday'])"
+                },
+                "position": 6
+              },
+              {
+                "id": "count_quiz",
+                "type": "quiz",
+                "payload": {
+                  "question": "How many more books were read Tuesday than Monday?",
+                  "choices": [
+                    {
+                      "id": "gap",
+                      "text": "3 books"
+                    },
+                    {
+                      "id": "total",
+                      "text": "13 books"
+                    },
+                    {
+                      "id": "tuesday",
+                      "text": "8 books"
+                    }
+                  ],
+                  "answer": "gap",
+                  "explanation": "Subtract Monday's 5 from Tuesday's 8. Thirteen is the sum and eight is Tuesday's count."
+                },
+                "position": 7
+              }
+            ],
+            "position": 1
+          },
+          {
+            "id": "audit_bar",
+            "title": "Check the chart and explain it",
+            "blocks": [
+              {
+                "id": "audit_heading",
+                "type": "heading",
+                "payload": {
+                  "level": 2,
+                  "text": "Explain the comparison"
+                },
+                "position": 1
+              },
+              {
+                "id": "baseline_tip",
+                "type": "callout",
+                "payload": {
+                  "tone": "tip",
+                  "text": "Start a bar chart at zero so readers can compare lengths against the same baseline."
+                },
+                "position": 2
+              },
+              {
+                "id": "audit_flow",
+                "type": "mermaid",
+                "payload": {
+                  "kind": "flowchart",
+                  "source": "flowchart LR\n  A[Read the values] --> B[Compute the gap]\n  B --> C[Check the baseline]",
+                  "description": "Read both values first, calculate their difference, and check that the bars start at zero."
+                },
+                "position": 3
+              },
+              {
+                "id": "audit_task",
+                "type": "exercise",
+                "payload": {
+                  "prompt": "Sketch a chart for the three days. Label the axes and write one sentence comparing Tuesday with Wednesday.",
+                  "hints": [
+                    "Put days on the horizontal axis and books on the vertical axis.",
+                    "Use a zero baseline and evenly spaced ticks."
+                  ],
+                  "solution": "Draw bars at 5, 8 and 6 books. Tuesday had 2 more books than Wednesday because 8 − 6 = 2.",
+                  "criteria": [
+                    "All three heights match the table.",
+                    "The vertical axis starts at zero and names the unit.",
+                    "The comparison gives 2 books and names both days."
+                  ]
+                },
+                "position": 4
+              },
+              {
+                "id": "audit_summary",
+                "type": "summary",
+                "payload": {
+                  "points": [
+                    "Read the units and scale before comparing values.",
+                    "Subtract the smaller count from the larger to get the absolute difference.",
+                    "Check the baseline and keep a text or table equivalent."
+                  ]
+                },
+                "position": 5
+              }
+            ],
+            "position": 2
+          }
+        ],
+        "position": 1
+      }
+    ]
+  },
+  "assets": [
+    {
+      "id": "books",
+      "path": "assets/books.webp",
+      "mime": "image/webp"
+    }
+  ]
+}

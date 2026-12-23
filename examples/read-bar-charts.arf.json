@@ -1,0 +1,62 @@
+{
+  "format": "ARF",
+  "version": 1,
+  "roadmap": {
+    "title": "Read and audit bar charts",
+    "description": "For learners comfortable with whole-number subtraction. Finish by checking a chart against its source values.",
+    "nodes": [
+      {
+        "id": "axis_units",
+        "title": "Read the axis and units",
+        "kind": "topic",
+        "description": "Identify the title, categories, unit and scale on two charts."
+      },
+      {
+        "id": "read_values",
+        "title": "Read values from a scale",
+        "kind": "skill",
+        "description": "Read exact bar values using labeled ticks and mark estimates as approximate."
+      },
+      {
+        "id": "baseline",
+        "title": "Check the baseline",
+        "kind": "topic",
+        "description": "Explain how starting above zero can exaggerate the visual gap between bars."
+      },
+      {
+        "id": "compare",
+        "title": "Compare counts and differences",
+        "kind": "module",
+        "description": "Compute the absolute difference and write a comparison with the correct unit."
+      },
+      {
+        "id": "chart_audit",
+        "title": "Audit and revise a bar chart",
+        "kind": "project",
+        "description": "Deliver a zero-based chart, an equivalent table and a two-sentence explanation. Verify the plotted counts against the table."
+      }
+    ],
+    "edges": [
+      {
+        "source": "axis_units",
+        "target": "read_values"
+      },
+      {
+        "source": "axis_units",
+        "target": "baseline"
+      },
+      {
+        "source": "read_values",
+        "target": "compare"
+      },
+      {
+        "source": "baseline",
+        "target": "chart_audit"
+      },
+      {
+        "source": "compare",
+        "target": "chart_audit"
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "format": "ATF",
+  "version": 1,
+  "tutorial": {
+    "title": "Tutorial title",
+    "language": "en",
+    "difficulty": "beginner",
+    "objectives": [
+      "State an observable outcome."
+    ],
+    "prerequisites": [],
+    "chapters": [
+      {
+        "id": "first_chapter",
+        "title": "First chapter",
+        "lessons": [
+          {
+            "id": "first_lesson",
+            "title": "First lesson",
+            "blocks": [
+              {
+                "id": "explain",
+                "type": "paragraph",
+                "payload": {
+                  "text": "Explain the concept and show a worked example."
+                },
+                "position": 1
+              },
+              {
+                "id": "takeaways",
+                "type": "summary",
+                "payload": {
+                  "points": [
+                    "State the key ideas in recall-friendly language."
+                  ]
+                },
+                "position": 2
+              }
+            ],
+            "position": 1
+          }
+        ],
+        "position": 1
+      }
+    ]
+  },
+  "assets": []
+}

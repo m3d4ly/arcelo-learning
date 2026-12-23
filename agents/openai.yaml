@@ -1,0 +1,4 @@
+interface:
+  display_name: "Arcelo Learning"
+  short_description: "Build validated roadmaps and tutorials"
+  default_prompt: "Use $arcelo-learning to build an Arcelo roadmap and an interactive tutorial for my learning goal."
